@@ -1,0 +1,130 @@
+2025-08-29 16:05:41,619 - __main__ - INFO - Starting Financial Knowledge Analysis System
+2025-08-29 16:05:41,619 - __main__ - INFO - ============================================================
+2025-08-29 16:05:41,619 - __main__ - INFO - ============================================================
+2025-08-29 16:05:41,619 - __main__ - INFO - STEP 1: RUNNING ARTICLE EXTRACTOR
+2025-08-29 16:05:41,619 - __main__ - INFO - ============================================================
+2025-08-29 16:05:49,215 - __main__ - INFO - Starting extraction from FinCatch_Sources_Medium.csv
+2025-08-29 16:05:49,266 - extractor - INFO - Processing 30 URLs from FinCatch_Sources_Medium.csv
+2025-08-29 16:05:49,274 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Currency
+2025-08-29 16:05:49,275 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Interest_rate
+2025-08-29 16:05:49,275 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Annual_percentage_rate
+2025-08-29 16:06:02,534 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Compound_interest
+2025-08-29 16:06:02,536 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Annual_percentage_rate
+2025-08-29 16:06:03,477 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Time_value_of_money
+2025-08-29 16:06:03,477 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Interest_rate
+2025-08-29 16:06:03,477 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Central_bank_rate
+2025-08-29 16:06:03,478 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Currency
+2025-08-29 16:06:10,188 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio
+2025-08-29 16:06:10,188 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Compound_interest
+2025-08-29 16:06:11,564 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Earnings_per_share
+2025-08-29 16:06:11,564 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Time_value_of_money
+2025-08-29 16:06:19,939 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Market_capitalization
+2025-08-29 16:06:19,940 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio
+2025-08-29 16:06:22,931 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Valuation_(finance)
+2025-08-29 16:06:22,931 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Earnings_per_share
+2025-08-29 16:06:26,779 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Dividend
+2025-08-29 16:06:26,780 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Market_capitalization
+2025-08-29 16:06:27,763 - extractor - ERROR - Error extracting from https://en.wikipedia.org/wiki/Central_bank_rate: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Central_bank_rate
+2025-08-29 16:06:27,768 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Dividend_yield
+2025-08-29 16:06:27,768 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Central_bank_rate
+2025-08-29 16:06:32,456 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Dividend_payout_ratio
+2025-08-29 16:06:32,456 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Valuation_(finance)
+2025-08-29 16:06:35,817 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Financial_ratio
+2025-08-29 16:06:35,817 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Dividend
+2025-08-29 16:06:38,480 - extractor - INFO - Extracting from: https://en.wikipedia.org/wiki/Return_on_equity
+2025-08-29 16:06:38,481 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Dividend_yield
+2025-08-29 16:06:41,962 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/i/investing.asp
+2025-08-29 16:06:41,963 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Dividend_payout_ratio
+2025-08-29 16:06:41,964 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Investing in Mutual Funds_ What They Are and How They Work.html
+2025-08-29 16:06:49,717 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/s/stock.asp
+2025-08-29 16:06:49,720 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/i/investing.asp
+2025-08-29 16:06:49,721 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Stocks_ What They Are, Main Types, and How They Differ From Bonds.html
+2025-08-29 16:06:51,012 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/b/bond.asp
+2025-08-29 16:06:51,013 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Return_on_equity
+2025-08-29 16:06:51,014 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Stocks_ What They Are, Main Types, and How They Differ From Bonds.html
+2025-08-29 16:06:52,269 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/m/mutualfund.asp
+2025-08-29 16:06:52,269 - extractor - INFO - Completed extraction for: https://en.wikipedia.org/wiki/Financial_ratio
+2025-08-29 16:06:52,270 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Investing in Mutual Funds_ What They Are and How They Work.html
+2025-08-29 16:06:56,760 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/e/etf.asp
+2025-08-29 16:06:56,762 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/s/stock.asp
+2025-08-29 16:06:56,763 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Exchange-Traded Fund (ETF)_ What It Is and How to Invest.html
+2025-08-29 16:06:58,037 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/f/financial_planning.asp
+2025-08-29 16:06:58,037 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/b/bond.asp
+2025-08-29 16:06:58,041 - extractor - ERROR - Error extracting from https://www.investopedia.com/terms/f/financial_planning.asp: Local Investopedia HTML not found for URL: https://www.investopedia.com/terms/f/financial_planning.asp
+2025-08-29 16:06:58,042 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/r/retirement-planning.asp
+2025-08-29 16:06:58,042 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/f/financial_planning.asp
+2025-08-29 16:06:58,042 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/What Is Retirement Planning_ Steps, Stages, and What to Consider.html
+2025-08-29 16:06:59,956 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/b/budget.asp
+2025-08-29 16:06:59,956 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/m/mutualfund.asp
+2025-08-29 16:06:59,957 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/What Is a Budget_ Plus 11 Budgeting Myths Holding You Back.html
+2025-08-29 16:07:00,007 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/d/debtmanagement.asp
+2025-08-29 16:07:00,007 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/b/budget.asp
+2025-08-29 16:07:00,013 - extractor - ERROR - Error extracting from https://www.investopedia.com/terms/d/debtmanagement.asp: Local Investopedia HTML not found for URL: https://www.investopedia.com/terms/d/debtmanagement.asp
+2025-08-29 16:07:00,013 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/t/technicalanalysis.asp
+2025-08-29 16:07:00,013 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/d/debtmanagement.asp
+2025-08-29 16:07:00,014 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Master Technical Analysis_ Unlock Investment Opportunities and Trade Strategies.html
+2025-08-29 16:07:04,446 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/f/fundamentalanalysis.asp
+2025-08-29 16:07:04,446 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/r/retirement-planning.asp
+2025-08-29 16:07:04,447 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Fundamental Analysis_ Principles, Types, and How to Use It.html
+2025-08-29 16:07:05,897 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/o/option.asp
+2025-08-29 16:07:05,898 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/t/technicalanalysis.asp
+2025-08-29 16:07:05,899 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Understanding Options_ Types, Spreads & Risk Metrics Explained.html
+2025-08-29 16:07:06,076 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/f/futurescontract.asp
+2025-08-29 16:07:06,076 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/e/etf.asp
+2025-08-29 16:07:06,077 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Futures Contracts_ Definition, Types, Mechanics, and Trading Use.html
+2025-08-29 16:07:06,110 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/r/realestateinvesting.asp
+2025-08-29 16:07:06,110 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/f/futurescontract.asp
+2025-08-29 16:07:06,112 - extractor - ERROR - Error extracting from https://www.investopedia.com/terms/r/realestateinvesting.asp: Local Investopedia HTML not found for URL: https://www.investopedia.com/terms/r/realestateinvesting.asp
+2025-08-29 16:07:06,112 - extractor - INFO - Extracting from: https://www.investopedia.com/terms/c/cryptocurrency.asp
+2025-08-29 16:07:06,112 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/r/realestateinvesting.asp
+2025-08-29 16:07:06,113 - extractor - INFO - Using local Investopedia file: /Users/henry/Downloads/task/investopedia-asp/Cryptocurrency Explained With Pros and Cons for Investment.html
+2025-08-29 16:07:06,147 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/c/cryptocurrency.asp
+2025-08-29 16:07:09,383 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/f/fundamentalanalysis.asp
+2025-08-29 16:07:09,769 - extractor - INFO - Completed extraction for: https://www.investopedia.com/terms/o/option.asp
+2025-08-29 16:07:09,864 - extractor - INFO - Results saved to extracted_articles.json
+2025-08-29 16:07:09,864 - extractor - INFO - Extraction complete: 26/30 successful
+2025-08-29 16:07:09,868 - __main__ - INFO - Extraction completed: 26/30 articles successful
+2025-08-29 16:07:09,868 - __main__ - INFO - Results saved to extracted_articles.json
+2025-08-29 16:07:09,909 - __main__ - INFO - ✅ Extractor completed successfully
+2025-08-29 16:07:09,909 - __main__ - INFO - ============================================================
+2025-08-29 16:07:09,909 - __main__ - INFO - STEP 2: RUNNING CAUSAL RELATIONSHIP VISUALIZER
+2025-08-29 16:07:09,909 - __main__ - INFO - ============================================================
+2025-08-29 16:07:10,683 - causal_visualizer - INFO - Proceeding without spaCy model; using lightweight text processing only
+2025-08-29 16:07:10,697 - causal_visualizer - ERROR - Failed to connect to Neo4j: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [Errno 61] Connection refused)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [Errno 61] Connection refused)
+2025-08-29 16:07:10,698 - __main__ - WARNING - Neo4j not available. Building relationships from extracted articles...
+2025-08-29 16:07:10,764 - __main__ - INFO - Causal graph visualization created from extracted data
+2025-08-29 16:07:10,764 - __main__ - INFO - ✅ Causal visualizer completed successfully
+2025-08-29 16:07:10,764 - __main__ - INFO - ============================================================
+2025-08-29 16:07:10,764 - __main__ - INFO - STEP 3: RUNNING CLUSTERING MODULE
+2025-08-29 16:07:10,764 - __main__ - INFO - ============================================================
+2025-08-29 16:07:11,208 - clustering_module - INFO - Loaded 30 articles
+2025-08-29 16:07:11,209 - __main__ - INFO - Loaded articles for clustering
+2025-08-29 16:07:11,209 - __main__ - INFO - Finding optimal number of clusters...
+2025-08-29 16:07:11,236 - clustering_module - INFO - Extracted TF-IDF features: (26, 782)
+2025-08-29 16:07:11,437 - clustering_module - INFO - Extracted TF-IDF features: (26, 782)
+2025-08-29 16:07:11,462 - clustering_module - INFO - Extracted TF-IDF features: (26, 782)
+2025-08-29 16:07:11,472 - clustering_module - INFO - Clustering completed using kmeans
+2025-08-29 16:07:11,472 - __main__ - INFO - Optimal number of clusters: 8
+2025-08-29 16:07:11,497 - clustering_module - INFO - Extracted TF-IDF features: (26, 782)
+2025-08-29 16:07:11,522 - clustering_module - INFO - Extracted TF-IDF features: (26, 782)
+2025-08-29 16:07:11,532 - clustering_module - INFO - Clustering completed using kmeans
+2025-08-29 16:07:11,532 - __main__ - INFO - Clustering Evaluation:
+2025-08-29 16:07:11,532 - __main__ - INFO - Silhouette Score: 0.277
+2025-08-29 16:07:11,532 - __main__ - INFO - Number of Clusters: 8
+2025-08-29 16:07:11,594 - clustering_module - INFO - Clustering visualization saved to clustering_visualization.html
+2025-08-29 16:07:11,594 - __main__ - INFO - Clustering visualization created
+2025-08-29 16:07:11,595 - clustering_module - INFO - Clusters exported to clustered_articles.json
+2025-08-29 16:07:11,595 - __main__ - INFO - Clustering results exported
+2025-08-29 16:07:11,595 - __main__ - INFO - ✅ Clustering module completed successfully
+2025-08-29 16:07:11,595 - __main__ - INFO - ============================================================
+2025-08-29 16:07:11,595 - __main__ - INFO - CREATING SUMMARY REPORT
+2025-08-29 16:07:11,595 - __main__ - INFO - ============================================================
+2025-08-29 16:07:11,595 - __main__ - INFO - Summary report created: summary_report.md
+2025-08-29 16:07:11,595 - __main__ - INFO - ============================================================
+2025-08-29 16:07:11,595 - __main__ - INFO - SYSTEM EXECUTION COMPLETED
+2025-08-29 16:07:11,595 - __main__ - INFO - Components successful: 3/3
+2025-08-29 16:07:11,595 - __main__ - INFO - Total execution time: 89.98 seconds
+2025-08-29 16:07:11,595 - __main__ - INFO - ============================================================
+2025-08-29 16:07:11,595 - __main__ - INFO - 🎉 All components completed successfully!

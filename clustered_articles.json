@@ -1,0 +1,178 @@
+{
+  "clustering_info": {
+    "algorithm": "kmeans",
+    "n_clusters": 8,
+    "evaluation_metrics": {
+      "silhouette_score": 0.2774628288807361,
+      "calinski_harabasz_score": 2.312975086275,
+      "davies_bouldin_score": 1.5765704200997646,
+      "n_clusters": 8,
+      "cluster_sizes": {
+        "0": 3,
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 7,
+        "6": 3,
+        "7": 3
+      }
+    }
+  },
+  "clusters": {
+    "0": [
+      {
+        "title": "Annual percentage rate",
+        "source": "wiki",
+        "summary": "The annual percentage rate of charge (APR) is the interest rate for a whole year (annualized) It is a finance charge expressed as an annual rate. In some areas, it is the simplified counterpart to the effective interest rate that the borrower will pay on a loan.",
+        "url": "https://en.wikipedia.org/wiki/Annual_percentage_rate"
+      },
+      {
+        "title": "Interest rate",
+        "source": "wiki",
+        "summary": "Interest rates reflect a borrower's willingness to pay for money now over money in the future. Failure of a borrower to continue paying interest is an example of default, which may be followed by bankruptcy proceedings. In monetary policy and macroeconomics, term \"interest rate\" is also often used as shorthand for central bank's policy rate.",
+        "url": "https://en.wikipedia.org/wiki/Interest_rate"
+      },
+      {
+        "title": "Compound interest",
+        "source": "wiki",
+        "summary": "Compound interest is interest accumulated from a principal sum and previously accumulated interest. It is the result of reinvesting or retaining interest that would otherwise be paid out. Compounding interest depends on the simple interest rate applied and the frequency at which the interest is compounded.",
+        "url": "https://en.wikipedia.org/wiki/Compound_interest"
+      }
+    ],
+    "7": [
+      {
+        "title": "Currency",
+        "source": "wiki",
+        "summary": "A currency is a standardization of money in any form, in use or circulation as a medium of exchange, for example banknotes and coins. Currencies in this sense are either chosen by users or decreed by governments. Other definitions of the term currency appear in the respective synonymous articles: banknote, coin, and money.",
+        "url": "https://en.wikipedia.org/wiki/Currency"
+      },
+      {
+        "title": "Time value of money",
+        "source": "wiki",
+        "summary": "The time value of money refers to the fact that there is normally a greater benefit to receiving a sum of money now rather than an identical sum later. Money you have today can be invested to earn a positive rate of return, producing more money tomorrow. A dollar today is worth more than a dollar in the future.",
+        "url": "https://en.wikipedia.org/wiki/Time_value_of_money"
+      },
+      {
+        "title": "What Is Retirement Planning? Steps, Stages, and What to Consider",
+        "source": "investopedia",
+        "summary": "Julia Kagan is a financial/consumer journalist and former senior editor, personal finance, of Investopedia. Suzanne is a content marketer, writer, and fact-checker.",
+        "url": "https://www.investopedia.com/terms/r/retirement-planning.asp"
+      }
+    ],
+    "5": [
+      {
+        "title": "Price–earnings ratio",
+        "source": "wiki",
+        "summary": "The ratio is used for valuing companies and to find out whether they are overvalued or undervalued. Companies with losses (negative earnings) or no profit have an undefined P/E ratio (usually shown as \"not applicable\" or \"N/A\"). There is a general consensus among most investors that around 10 to 20 is 'fairly valued'",
+        "url": "https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio"
+      },
+      {
+        "title": "Earnings per share",
+        "source": "wiki",
+        "summary": "EPS is the monetary value of earnings per outstanding share of common stock for a company during a defined period of time, often a year. It is a key measure of corporate profitability, focusing on the interests of the company's owners (shareholders) and is commonly used to price stocks. In the United States, the Financial Accounting Standards Board (FASB) requires EPS information for the four major categories of the income statement: continuing operations, discontinued operations, extraordinary items, and net income.",
+        "url": "https://en.wikipedia.org/wiki/Earnings_per_share"
+      },
+      {
+        "title": "Market capitalization",
+        "source": "wiki",
+        "summary": "Market capitalization is equal to the market price per common share multiplied by the number of common shares outstanding. It is sometimes used to rank the size of companies. A more comprehensive measure of a firm's size is enterprise value (EV), which gives effect to outstanding debt, preferred stock, and other factors.",
+        "url": "https://en.wikipedia.org/wiki/Market_capitalization"
+      },
+      {
+        "title": "Valuation (finance)",
+        "source": "wiki",
+        "summary": "In finance, valuation is the process of determining the value of a (potential) investment, asset, or security. There are three approaches taken, namely discounted cashflow valuation, relative valuation, and contingent claim valuation. Valuations may be needed for various reasons such as investment analysis, capital budgeting, merger and acquisition transactions, financial reporting.",
+        "url": "https://en.wikipedia.org/wiki/Valuation_(finance)"
+      },
+      {
+        "title": "Dividend",
+        "source": "wiki",
+        "summary": "A dividend is a distribution of profits by a corporation to its shareholders. The stock exchange decreases the price of the stock by the dividend to remove volatility. A corporation is usually prohibited from paying a dividend out of its capital.",
+        "url": "https://en.wikipedia.org/wiki/Dividend"
+      },
+      {
+        "title": "Dividend yield",
+        "source": "wiki",
+        "summary": "The dividend yield or dividend–price ratio of a share is the dividend per share divided by the price per share. It is also a company's total annual dividend payments divided by its market capitalization, assuming the number of shares is constant. Historically, a higher dividend yield has been considered to be desirable among many investors.",
+        "url": "https://en.wikipedia.org/wiki/Dividend_yield"
+      },
+      {
+        "title": "Return on equity",
+        "source": "wiki",
+        "summary": "The return on equity (ROE) is a measure of the profitability of a business in relation to its equity. ROE is equal to a fiscal year's net income (after preferred stock dividends, before common stock dividends), divided by total equity (excluding preferred shares), expressed as a percentage.",
+        "url": "https://en.wikipedia.org/wiki/Return_on_equity"
+      }
+    ],
+    "3": [
+      {
+        "title": "Dividend payout ratio",
+        "source": "wiki",
+        "summary": "The dividend payout ratio is the fraction of net income a firm pays to its stockholders in dividends. High growth firms in early life generally have low or zero payout ratios. As they mature, they tend to return more of the earnings back to investors.",
+        "url": "https://en.wikipedia.org/wiki/Dividend_payout_ratio"
+      },
+      {
+        "title": "Stocks: What They Are, Main Types, and How They Differ From Bonds",
+        "source": "investopedia",
+        "summary": "Thomas J Catalano is a CFP and Registered Investment Adviser with the state of South Carolina. Thomas' experience gives him expertise in a variety of areas including investments, retirement, insurance, and financial planning.",
+        "url": "https://www.investopedia.com/terms/b/bond.asp"
+      }
+    ],
+    "2": [
+      {
+        "title": "Investing in Mutual Funds: What They Are and How They Work",
+        "source": "investopedia",
+        "summary": "David is an Investopedia fact checker since 2020. He has validated over 1,100 articles on a wide range of financial and investment topics. David is comprehensively experienced in many facets ofFinancial and legal research and publishing.",
+        "url": "https://www.investopedia.com/terms/i/investing.asp"
+      }
+    ],
+    "1": [
+      {
+        "title": "Financial ratio",
+        "source": "wiki",
+        "summary": "A financial ratio or accounting ratio states the relative magnitude of two selected numerical values taken from an enterprise's financial statements. Often used in accounting, there are many standard ratios used to evaluate the overall financial condition of a corporation or other organization. Financial ratios may be used by managers within a firm, by current and potential shareholders (owners) of a firm and by a firm's creditors. Financial analysts use financial ratios to compare the strengths and weaknesses in various companies.",
+        "url": "https://en.wikipedia.org/wiki/Financial_ratio"
+      },
+      {
+        "title": "Stocks: What They Are, Main Types, and How They Differ From Bonds",
+        "source": "investopedia",
+        "summary": "Thomas J Catalano is a CFP and Registered Investment Adviser with the state of South Carolina. Thomas' experience gives him expertise in a variety of areas including investments, retirement, insurance, and financial planning.",
+        "url": "https://www.investopedia.com/terms/s/stock.asp"
+      }
+    ],
+    "4": [
+      {
+        "title": "Investing in Mutual Funds: What They Are and How They Work",
+        "source": "investopedia",
+        "summary": "David is an Investopedia fact checker since 2020. He has validated over 1,100 articles on a wide range of financial and investment topics. David is comprehensively experienced in many facets ofFinancial and legal research and publishing.",
+        "url": "https://www.investopedia.com/terms/m/mutualfund.asp"
+      },
+      {
+        "title": "What Is a Budget? Plus 11 Budgeting Myths Holding You Back",
+        "source": "investopedia",
+        "summary": "",
+        "url": "https://www.investopedia.com/terms/b/budget.asp"
+      },
+      {
+        "title": "Exchange-Traded Fund (ETF): What It Is and How to Invest",
+        "source": "investopedia",
+        "summary": "Jiwon Ma is a fact checker and research analyst with a background in cybersecurity, international security, technology, and privacy policies. She consulted for a global financial institution on cybersecurity policies and conducted research as a Research Analyst at the Belfer Center for Science and International Affairs.",
+        "url": "https://www.investopedia.com/terms/e/etf.asp"
+      }
+    ],
+    "6": [
+      {
+        "title": "Master Technical Analysis: Unlock Investment Opportunities and Trade Strategies",
+        "source": "investopedia",
+        "summary": "Charlene Rhinehart is a CPA , CFE, chair of an Illinois CPA Society committee. She has a degree in accounting and finance from DePaul University.",
+        "url": "https://www.investopedia.com/terms/t/technicalanalysis.asp"
+      },
+      {
+        "title": "Futures Contracts: Definition, Types, Mechanics, and Trading Use",
+        "source": "investopedia",
+        "summary": "",
+        "url": "https://www.investopedia.com/terms/f/futurescontract.asp"
+      }
+    ]
+  }
+}
